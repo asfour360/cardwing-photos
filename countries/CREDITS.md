@@ -50,5 +50,6 @@ No attribution is required for any of them; photographers are credited here as a
 | TH | Thailand | Phi Phi Island bay below limestone hills | Evan Krause | Unsplash License | https://unsplash.com/photos/boats-in-bay-on-phi-phi-island-BU6lABNbTpA | 2026-12-03 | cropped and resized |
 | AU | Australia | Sydney Harbour from the air | Jamie Davies | Unsplash License | https://unsplash.com/photos/sydney-harbour-bridge-and-opera-house-Hao52Fu9-F8 | 2026-12-03 | cropped and resized |
 | NZ | New Zealand | Waterfall in Milford Sound | Timo Volz | Unsplash License | https://unsplash.com/photos/red-boat-on-water-falls-during-daytime-WYRLlbttQAI | 2026-12-03 | cropped and resized |
+| IL | Palestine | Dome of the Rock above the Old City, Jerusalem | Raimond Klavins | Unsplash License | https://unsplash.com/photos/dome-of-the-rock-in-jerusalem-030ZIU1Rook | 2026-12-03 | cropped and resized |
 
 Each country also has a 4:5 tall crop (<iso2>-tall.jpg) of the same source image, cropped and resized.
