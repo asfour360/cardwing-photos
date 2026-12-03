@@ -1,9 +1,11 @@
 # Country photos: credits
 
 Photos behind the trip pages, one per destination country: `countries/<iso2 lowercase>.jpg`, JPEG 1600x1000 (16:10), metadata stripped.
-All are from Wikimedia Commons under CC0 or public domain, with licence checked on the Commons file page on the date retrieved (imports from Flickr only where the Commons licence review passed). No attribution is required; authors are credited here as a courtesy.
+The first 23 (US to HK) are from Wikimedia Commons under CC0 or public domain, with licence checked on the Commons file page on the date retrieved (imports from Flickr only where the Commons licence review passed).
+Photos added from 2026-12-03 (DO onwards) are from Unsplash under the Unsplash License (free for commercial use, no attribution required; free photos only, never Unsplash+), or from Pexels under the Pexels License, with licence checked on the photo page on the date retrieved. New photos never come from Wikimedia Commons or Wikipedia.
+No attribution is required for any of them; photographers are credited here as a courtesy.
 
-| ISO | Country | Photo shows | Author (as given on Commons) | Licence | Source file page | Retrieved | Modified |
+| ISO | Country | Photo shows | Author (as given on the source) | Licence | Source file page | Retrieved | Modified |
 |---|---|---|---|---|---|---|---|
 | US | United States | Golden Gate Bridge from Battery Spencer, San Francisco | Choinowski | CC0 | https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_in_2012_as_seen_from_Battery_Spencer.jpg | 2026-11-13 | cropped and resized |
 | CA | Canada | Moraine Lake and the Valley of the Ten Peaks, Banff National Park | Farwestern | Public domain | https://commons.wikimedia.org/wiki/File:Moraine_Lake_Panorama.jpg | 2026-11-13 | cropped and resized |
@@ -28,5 +30,25 @@ All are from Wikimedia Commons under CC0 or public domain, with licence checked 
 | GU | Guam | Tanguisson Beach Park | Daderot | CC0 | https://commons.wikimedia.org/wiki/File:Tanguisson_Beach_Park,_Guam_-_DSC01129.JPG | 2026-11-14 | cropped and resized |
 | GW | Guinea-Bissau | Bissau cityscape | Aboubacarkhoraa | CC0 | https://commons.wikimedia.org/wiki/File:Vue_du_ciel_de_Bissau.jpg | 2026-11-14 | cropped and resized |
 | HK | Hong Kong | Hong Kong skyline and waterfront | Mustang Joe | CC0 | https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline1.jpg | 2026-11-14 | cropped and resized |
+| DO | Dominican Republic | Green headland over the sea, Samaná | Wilson Paulino | Unsplash License | https://unsplash.com/photos/green-mountain-beside-blue-sea-under-white-clouds-and-blue-sky-during-daytime-xH0Z1hpuZGQ | 2026-12-03 | cropped and resized |
+| PR | Puerto Rico | Historic fortress on the coast, Old San Juan | Erick Morales Oyola | Unsplash License | https://unsplash.com/photos/historic-fortress-on-a-coastal-peninsula-under-clear-blue-sky-lF8w1vT0SRU | 2026-12-03 | cropped and resized |
+| AW | Aruba | Palm-lined white sand beach | Sebastian Schuster | Unsplash License | https://unsplash.com/photos/a-beautiful-tropical-beach-with-palm-trees-and-ocean-h1kDlm1YviY | 2026-12-03 | cropped (right edge removed) and resized |
+| BB | Barbados | Palm trees and sea rock at Bathsheba | carla | Unsplash License | https://unsplash.com/photos/palm-trees-frame-a-large-rock-in-the-ocean-fNJA4sW_eBg | 2026-12-03 | cropped and resized |
+| JM | Jamaica | Boats off the beach at Negril | Tom Podmore | Unsplash License | https://unsplash.com/photos/a-group-of-boats-floating-on-top-of-a-body-of-water-CDTL4Wtyi8w | 2026-12-03 | cropped and resized |
+| CR | Costa Rica | Arenal Volcano reflected in a lake | Patricia Palacín | Unsplash License | https://unsplash.com/photos/a-lake-with-trees-and-a-mountain-in-the-background-EitAJO7TDLk | 2026-12-03 | cropped and resized |
+| PE | Peru | Machu Picchu and Huayna Picchu | Eddie Kiszka | Unsplash License | https://unsplash.com/photos/machu-picchu-stone-ruins-in-peru-rFESpq5MMTg | 2026-12-03 | cropped and resized |
+| BR | Brazil | Sugarloaf Mountain and Botafogo Bay, Rio de Janeiro | Agustin Diaz Gargiulo | Unsplash License | https://unsplash.com/photos/aerial-photography-of-cityscape-near-sea-7F65HDP0-E0 | 2026-12-03 | cropped and resized |
+| IE | Ireland | Cliffs of Moher above the Atlantic | Evgeni Gitlits | Unsplash License | https://unsplash.com/photos/cliffs-of-moher-rocky-coastal-landscape-ecy226IsDtw | 2026-12-03 | cropped and resized |
+| IS | Iceland | Black sand beach and sea stacks, Vík | Adam Jang | Unsplash License | https://unsplash.com/photos/black-sand-beach-in-vik-iceland-MLKrf51NV8w | 2026-12-03 | cropped and resized |
+| GR | Greece | Oia, Santorini, at dusk | James Ting | Unsplash License | https://unsplash.com/photos/white-buildings-on-oia-cliffside-6N2mSJsKTtA | 2026-12-03 | cropped and resized |
+| CH | Switzerland | Matterhorn at sunrise reflected in a lake | Nadine Marfurt | Unsplash License | https://unsplash.com/photos/mountain-peak-reflecting-in-calm-lake-at-sunrise-FLfNL6XuOEM | 2026-12-03 | cropped and resized |
+| AT | Austria | Hallstatt on its lake below the mountains | GWANGJIN GO | Unsplash License | https://unsplash.com/photos/hallstatt-village-on-lake-shore-nrUi73McDOA | 2026-12-03 | cropped and resized |
+| CZ | Czechia | Prague Castle above the Vltava | Alexandra Tran | Unsplash License | https://unsplash.com/photos/a-view-of-a-city-from-across-a-river-cf8Zk6uB07s | 2026-12-03 | cropped and resized |
+| HR | Croatia | Dubrovnik bell tower and Adriatic through a wall opening | Arber Pacara | Unsplash License | https://unsplash.com/photos/bell-tower-and-walls-in-dubrovnik-W_mYw-c_xQU | 2026-12-03 | cropped and resized |
+| KR | South Korea | Hyangwonjeong Pavilion in autumn, Gyeongbokgung Palace, Seoul | INHYEOK PARK | Unsplash License | https://unsplash.com/photos/a-building-next-to-a-body-of-water-bkDo9iEGk7w | 2026-12-03 | cropped and resized |
+| SG | Singapore | Marina Bay skyline at night | Mike Enerio | Unsplash License | https://unsplash.com/photos/san-marina-bay-singapore-7ryPpZK1qV8 | 2026-12-03 | cropped and resized |
+| TH | Thailand | Phi Phi Island bay below limestone hills | Evan Krause | Unsplash License | https://unsplash.com/photos/boats-in-bay-on-phi-phi-island-BU6lABNbTpA | 2026-12-03 | cropped and resized |
+| AU | Australia | Sydney Harbour from the air | Jamie Davies | Unsplash License | https://unsplash.com/photos/sydney-harbour-bridge-and-opera-house-Hao52Fu9-F8 | 2026-12-03 | cropped and resized |
+| NZ | New Zealand | Waterfall in Milford Sound | Timo Volz | Unsplash License | https://unsplash.com/photos/red-boat-on-water-falls-during-daytime-WYRLlbttQAI | 2026-12-03 | cropped and resized |
 
 Each country also has a 4:5 tall crop (<iso2>-tall.jpg) of the same source image, cropped and resized.
