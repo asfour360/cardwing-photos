@@ -51,5 +51,30 @@ No attribution is required for any of them; photographers are credited here as a
 | AU | Australia | Sydney Harbour from the air | Jamie Davies | Unsplash License | https://unsplash.com/photos/sydney-harbour-bridge-and-opera-house-Hao52Fu9-F8 | 2026-12-03 | cropped and resized |
 | NZ | New Zealand | Waterfall in Milford Sound | Timo Volz | Unsplash License | https://unsplash.com/photos/red-boat-on-water-falls-during-daytime-WYRLlbttQAI | 2026-12-03 | cropped and resized |
 | IL | Palestine | Dome of the Rock above the Old City, Jerusalem | Raimond Klavins | Unsplash License | https://unsplash.com/photos/dome-of-the-rock-in-jerusalem-030ZIU1Rook | 2026-12-03 | cropped and resized |
+| TR | Türkiye | Hot air balloons over the fairy chimneys of Cappadocia | Igor Sporynin | Unsplash License | https://unsplash.com/photos/a-group-of-hot-air-balloons-in-the-sky-with-cappadocia-in-the-background-SagXn7H6HFg | 2026-12-04 | cropped and resized |
+| EG | Egypt | Great Sphinx and pyramids of Giza | Dilip Poddar | Unsplash License | https://unsplash.com/photos/the-pyramids-of-giza-and-the-sphinxs-of-egypt-1k7JC31SRyI | 2026-12-04 | cropped and resized |
+| MA | Morocco | Blue hillside town of Chefchaouen | Pretty Pink | Unsplash License | https://unsplash.com/photos/NncAbldgViA | 2026-12-04 | cropped and resized |
+| JO | Jordan | The Treasury (Al-Khazneh) at Petra seen from the Siq | Andrea Leopardi | Unsplash License | https://unsplash.com/photos/petra-jordan-irUJJCORE1c | 2026-12-04 | cropped and resized |
+| LB | Lebanon | Raouché Pigeon Rocks off Beirut on a clear day | Antoun Boustani | Pexels License | https://www.pexels.com/photo/pigeon-rocks-in-beirut-on-a-clear-day-37948997/ | 2026-12-04 | cropped and resized |
+| SA | Saudi Arabia | Edge of the World escarpment near Riyadh | Khalid Elkady | Unsplash License | https://unsplash.com/photos/brown-rock-formation-under-white-sky-during-daytime-Hls_41U87UM | 2026-12-04 | cropped and resized |
+| QA | Qatar | West Bay skyline at night across Doha Bay | Colin Watts | Unsplash License | https://unsplash.com/photos/a-view-of-a-city-at-night-from-across-the-water-R_sXKrvL9bM | 2026-12-04 | cropped and resized |
+| IN | India | Taj Mahal, Agra | Bharath Reddy | Unsplash License | https://unsplash.com/photos/taj-mahal-3UDKNMKfFss | 2026-12-04 | cropped and resized |
+| CN | China | Great Wall of China near Beijing | William Christen | Unsplash License | https://unsplash.com/photos/great-wall-of-china-hB_nkwIw5f4 | 2026-12-04 | cropped and resized |
+| VN | Vietnam | Limestone karsts and boats in Ha Long Bay | Marina Lobato | Unsplash License | https://unsplash.com/photos/boats-on-turquoise-ha-long-bay-kG7pOXbBfNs | 2026-12-04 | cropped and resized |
+| ID | Indonesia | Tegallalang rice terraces, Bali | Niklas Weiss | Unsplash License | https://unsplash.com/photos/rice-terraces-in-tegelalang-bali--2WlTWZLnRc | 2026-12-04 | cropped and resized |
+| PH | Philippines | El Nido bay and limestone hills, Palawan | Eibner Saliba | Unsplash License | https://unsplash.com/photos/el-nido-coastal-town-aerial-view-3T9dDY0WqDI | 2026-12-04 | cropped and resized |
+| MY | Malaysia | Petronas Twin Towers at sunset, Kuala Lumpur | Izuddin Helmi Adnan | Unsplash License | https://unsplash.com/photos/city-skyline-during-night-time-AdFzmpb_iSw | 2026-12-04 | cropped and resized |
+| ZA | South Africa | Table Mountain with its cloud, Cape Town | Jack Prommel | Unsplash License | https://unsplash.com/photos/a-mountain-with-a-large-cloud-hovering-over-it-a5m86vLCE6w | 2026-12-04 | cropped and resized |
+| KE | Kenya | Elephants crossing a track in Amboseli National Park | Neil and Zulma Scott | Unsplash License | https://unsplash.com/photos/4-elephants-walking-on-gray-dirt-road-during-daytime-hjv3VO-jpnc | 2026-12-04 | cropped and resized |
+| AR | Argentina | Cerro Torre near El Chaltén, Patagonia | Luiza Braun | Unsplash License | https://unsplash.com/photos/a-rocky-mountain-with-snow-with-fitz-roy-in-the-background-r0HnbUBb368 | 2026-12-04 | cropped and resized |
+| CL | Chile | Torres del Paine above their glacial lake | Mario La Pergola | Unsplash License | https://unsplash.com/photos/a-body-of-water-with-rocky-mountains-in-the-background-with-torres-del-paine-national-park-in-the-background-LG3K7bTn-VQ | 2026-12-04 | cropped and resized |
+| CO | Colombia | Wax palms in the Cocora Valley, Salento | David Restrepo | Unsplash License | https://unsplash.com/photos/a-lush-green-hillside-covered-in-palm-trees-omJtNsCi5gk | 2026-12-04 | cropped and resized |
+| CU | Cuba | El Capitolio and Gran Teatro, Havana | Meg von Haartman | Unsplash License | https://unsplash.com/photos/the-capitolio-nacional-in-havana-cuba-auIe3Oftgyo | 2026-12-04 | cropped (left edge removed) and resized |
+| BE | Belgium | Canal and old brick houses, Bruges | Suhail Kazi | Unsplash License | https://unsplash.com/photos/brown-brick-building-near-river-szEWk_Vg1_c | 2026-12-04 | cropped and resized |
+| SE | Sweden | Riddarholmen waterfront, Stockholm | Zahotoo _ | Unsplash License | https://unsplash.com/photos/city-skyline-with-waterfront-promenade-and-buildings-2WP6etuxw98 | 2026-12-04 | cropped and resized |
+| NO | Norway | Reine and its peaks, Lofoten | Vidar Nordli-Mathisen | Unsplash License | https://unsplash.com/photos/village-on-coast-of-reine-norway-641pLhGEEyg | 2026-12-04 | cropped and resized |
+| DK | Denmark | Colourful townhouses on Nyhavn, Copenhagen | Michael Jerrard | Unsplash License | https://unsplash.com/photos/q9KIP0iytbU | 2026-12-04 | cropped (left edge removed) and resized |
+| HU | Hungary | Hungarian Parliament across the Danube, Budapest | Krisztian Tabori | Unsplash License | https://unsplash.com/photos/hungarian-parliament-building-in-budapest-EyDPhY_idpQ | 2026-12-04 | cropped and resized |
+| PL | Poland | St. Mary's Basilica and Main Market Square, Kraków | Tomasz Tomal | Unsplash License | https://unsplash.com/photos/a-view-of-a-city-square-with-a-clock-tower-in-the-background-2lK0291iNHI | 2026-12-04 | cropped and resized |
 
 Each country also has a 4:5 tall crop (<iso2>-tall.jpg) of the same source image, cropped and resized.
