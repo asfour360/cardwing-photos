@@ -55,7 +55,7 @@ No attribution is required for any of them; photographers are credited here as a
 | EG | Egypt | Great Sphinx and pyramids of Giza | Dilip Poddar | Unsplash License | https://unsplash.com/photos/the-pyramids-of-giza-and-the-sphinxs-of-egypt-1k7JC31SRyI | 2026-12-04 | cropped and resized |
 | MA | Morocco | Blue hillside town of Chefchaouen | Pretty Pink | Unsplash License | https://unsplash.com/photos/NncAbldgViA | 2026-12-04 | cropped and resized |
 | JO | Jordan | The Treasury (Al-Khazneh) at Petra seen from the Siq | Andrea Leopardi | Unsplash License | https://unsplash.com/photos/petra-jordan-irUJJCORE1c | 2026-12-04 | cropped and resized |
-| LB | Lebanon | Raouché Pigeon Rocks off Beirut on a clear day | Antoun Boustani | Pexels License | https://www.pexels.com/photo/pigeon-rocks-in-beirut-on-a-clear-day-37948997/ | 2026-12-04 | cropped and resized |
+| LB | Lebanon | Raouché Pigeon Rocks off Beirut | Haidar Almosawy | Unsplash License | https://unsplash.com/photos/a-view-of-the-ocean-from-a-cliff-5OtvjVvhL-U | 2026-12-04 | cropped and resized |
 | SA | Saudi Arabia | Edge of the World escarpment near Riyadh | Khalid Elkady | Unsplash License | https://unsplash.com/photos/brown-rock-formation-under-white-sky-during-daytime-Hls_41U87UM | 2026-12-04 | cropped and resized |
 | QA | Qatar | West Bay skyline at night across Doha Bay | Colin Watts | Unsplash License | https://unsplash.com/photos/a-view-of-a-city-at-night-from-across-the-water-R_sXKrvL9bM | 2026-12-04 | cropped and resized |
 | IN | India | Taj Mahal, Agra | Bharath Reddy | Unsplash License | https://unsplash.com/photos/taj-mahal-3UDKNMKfFss | 2026-12-04 | cropped and resized |
